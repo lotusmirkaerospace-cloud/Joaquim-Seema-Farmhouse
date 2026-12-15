@@ -1,0 +1,115 @@
+#: locale=en
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_08CC3469_079F_4445_4152_8387DC8508CD.text = 99 Years Lease Land
+HotspotPanoramaOverlayTextImage_0994503E_07B7_7C3F_418B_206CD76FE684.text = Farmhouse
+HotspotPanoramaOverlayTextImage_1792E1AD_078F_DCDD_417C_582AB345EA38.text = Road
+HotspotPanoramaOverlayTextImage_0973F77F_0795_C43D_419B_559AC5D230F3.text = Valley
+HotspotPanoramaOverlayTextImage_094C2887_078B_4CCD_418E_A92E37CE9AB3.text = to
+
+### Tooltip
+HotspotMapOverlayArea_366D8B21_ED31_4F8C_D674_CCF315A21B0E.toolTip = Aerial View: Full Plot
+HotspotMapOverlayArea_114B8D70_F4DD_2352_4DE5_01133907AA5A.toolTip = Centre of the Plot
+HotspotMapOverlayArea_61893C93_0B99_B6B2_CD09_009030B4E045.toolTip = East Boundary
+HotspotMapOverlayArea_BAC118C6_CECB_45BD_68D2_54BE62A966EA.toolTip = Entrance Gate (North)
+HotspotMapOverlayArea_15CD149B_ED60_CBB9_1811_42CEEAA5F6AB.toolTip = North Boundary
+HotspotMapOverlayArea_9088FF74_F82B_A727_B9AD_7C5A0628925B.toolTip = North-East Aerial View
+HotspotMapOverlayArea_44A98343_355B_C51D_D74A_E78C45CB5FF0.toolTip = North-East Corner
+HotspotMapOverlayArea_819A2663_D0A3_DF7C_7EBF_938105E34175.toolTip = North-West Corner
+HotspotMapOverlayArea_0383D492_7803_1CA9_7E27_67069CC5430A.toolTip = South Boundary
+HotspotMapOverlayArea_62FA9900_702A_2C41_D202_579243E21C02.toolTip = South-East Aerial View
+HotspotMapOverlayArea_A4A45392_1089_C540_D40A_84DDEB456F47.toolTip = South-East Boundary
+HotspotMapOverlayArea_C1F918F1_B8A8_1774_47B9_3BB28971EC2F.toolTip = South-East Corner
+HotspotMapOverlayArea_06DA07EE_16E7_4963_07E7_51717C425BD8.toolTip = South-West Boundary
+HotspotMapOverlayArea_9EE5338C_09C6_C97B_7E57_5B105F71E973.toolTip = South-West Corner
+HotspotMapOverlayArea_1DD3CAA6_C882_F54B_56E3_3E3836A11E9B.toolTip = West Boundary
+HotspotMapOverlayArea_8127E869_10D9_FC98_5910_E80CCF971BBE.toolTip = West Side Close View
+
+## Media
+
+### Floorplan
+
+### Image
+imlevel_3BE44514_78C1_FA7B_41D0_5C9B7B80A1C3.url = media/map_B3F8A472_8291_73DF_4EA9_2168EC4EB2D7_en_0.webp
+imlevel_3BE45514_78C1_FA7B_41D2_A0F1445A0068.url = media/map_B3F8A472_8291_73DF_4EA9_2168EC4EB2D7_en_1.webp
+imlevel_3BE46514_78C1_FA7B_41D4_EF36F1788A76.url = media/map_B3F8A472_8291_73DF_4EA9_2168EC4EB2D7_en_2.webp
+imlevel_3BE58514_78C1_FA7B_41BC_0A58488C1ABE.url = media/map_B3F8A472_8291_73DF_4EA9_2168EC4EB2D7_en_3.webp
+imlevel_5AC9BE5D_7841_06E5_41A2_7D47224FC5CD.url = media/panorama_08B5401A_06FE_89CE_418C_5C4740BDFCC2_HS_0giundql_en.webp
+imlevel_5AC8CE3A_7841_06AF_41DE_14EA0AB65306.url = media/panorama_08B5401A_06FE_89CE_418C_5C4740BDFCC2_HS_mddcuos6_en.webp
+imlevel_1D4D2452_083B_D3AD_419C_3A868F675C96.url = media/panorama_08B5401A_06FE_89CE_418C_5C4740BDFCC2_HS_qgfra9oy_en.webp
+imlevel_3B0592C2_78C1_FFDF_41D5_73496E60E4B0.url = media/panorama_08B5401A_06FE_89CE_418C_5C4740BDFCC2_HS_vk80vrdt_en.webp
+imlevel_5ACA9E11_7841_067C_4194_0110A82094A8.url = media/panorama_08B5401A_06FE_89CE_418C_5C4740BDFCC2_HS_wn2i7a4u_en.webp
+
+### Title
+panorama_08B5401A_06FE_89CE_418C_5C4740BDFCC2.label = Aerial View: Full Plot
+panorama_0A443868_06FE_9A4A_4185_3F2F27BEED19.label = Centre of the Plot
+panorama_0A44DAD1_06FE_9E5A_4184_CECF73FCC4E1.label = East Boundary
+panorama_0A39F0B6_06FE_8AC6_4191_4E4676C359BC.label = Entrance Gate (North)
+panorama_0A44C97F_06FE_BA46_4175_1BFEB80708DD.label = North Boundary
+panorama_0BD65C1B_0705_B9CE_4192_C0AD5B742703.label = North-East Aerial View
+panorama_0A44122F_06FE_89C5_4194_0FB2D6908A7D.label = North-East Corner
+panorama_0A478695_06FD_96DA_4181_DBD10A5DFC6D.label = North-West Corner
+map_B3F8A472_8291_73DF_4EA9_2168EC4EB2D7.label = Site Plan
+panorama_0A479479_06FD_8A4A_418E_AFFFAC3E868E.label = South Boundary
+panorama_0BD62437_0705_89C6_4191_F29104B86E42.label = South-East Aerial View
+panorama_0A449C12_06FE_79DE_4175_F1E10DAA3ED9.label = South-East Boundary
+panorama_0A446371_06FE_8E5A_4170_3A3D05163E70.label = South-East Corner
+panorama_0A47A5BF_06FD_8AC6_4197_5B83C4E73BBF.label = South-West Boundary
+panorama_0A478D38_06FD_9BCB_4193_EBC677E9DCDA.label = South-West Corner
+panorama_0A479E40_06FD_B9BB_4171_E8B1F3EA52C8.label = West Boundary
+panorama_0A9F5D00_06FE_7BBB_4198_E259650C7B68.label = West Side Close View
+
+## Skin
+
+### Button
+Button_F5B60302_CCD0_6554_84EB_93ADBE6D0735.label = Aerial View: Full Plot
+Button_EBB270B2_CB92_8663_D3AD_BE6099B89194.label = Centre of the Plot
+Button_EBB270B2_CB92_8663_D3AD_BE6099B89194_mobile.label = Centre of the Plot
+Button_C5BD76B2_05AD_7883_D7E9_51584D9B2423.label = East Boundary
+Button_C5BD76B2_05AD_7883_D7E9_51584D9B2423_mobile.label = East Boundary
+Button_483232A9_2889_F56E_D9F9_01A4D58C4449_mobile.label = Entrance Gate
+Button_483232A9_2889_F56E_D9F9_01A4D58C4449.label = Entrance Gate (North)
+Button_F5B60302_CCD0_6554_84EB_93ADBE6D0735_mobile.label = Full Plot Aerial
+Button_00A707B7_413F_C40B_CC15_5DDDE6FD11D7.label = GAT
+Button_6622BE08_8E45_D41E_175E_CACB018C2771.label = Hide Gat
+Button_6622BE08_8E45_D41E_175E_CACB018C2771_mobile.label = Hide Gat
+Button_72C012AA_AFA9_6766_A123_461496FB448E_mobile.label = LIST
+Button_4FFD389A_AC84_FA39_ACE3_DEDB82191433.label = MAP
+Button_3C821F76_093F_3C57_EA1F_E63D317623AB_mobile.label = North Boundary
+Button_3C821F76_093F_3C57_EA1F_E63D317623AB.label = North Boundary
+Button_D181E608_5A79_9986_540F_160003086F29_mobile.label = North-East Aerial
+Button_D181E608_5A79_9986_540F_160003086F29.label = North-East Aerial View
+Button_B702D908_3DA9_C6B6_05F9_7C22B95F0906_mobile.label = North-East Corner
+Button_B702D908_3DA9_C6B6_05F9_7C22B95F0906.label = North-East Corner
+Button_B41E8378_1557_0276_0597_9E6D100183CA.label = North-West Corner
+Button_B41E8378_1557_0276_0597_9E6D100183CA_mobile.label = North-West Corner
+Button_A9660E8A_86FE_3C8C_5C5C_DCDF918A102E.label = Show Gat
+Button_A9660E8A_86FE_3C8C_5C5C_DCDF918A102E_mobile.label = Show Gat
+Button_50632BB4_4A4F_5E9F_4A6E_ABF99C15CBE9.label = South Boundary
+Button_50632BB4_4A4F_5E9F_4A6E_ABF99C15CBE9_mobile.label = South Boundary
+Button_631EA01A_4711_EF37_4956_2E0121600932_mobile.label = South-East Aerial
+Button_631EA01A_4711_EF37_4956_2E0121600932.label = South-East Aerial View
+Button_8C65D303_E8DA_BFCD_5E79_680960B40113.label = South-East Boundary
+Button_6283C383_702E_F495_EF97_CAADBCA26528_mobile.label = South-East Corner
+Button_6283C383_702E_F495_EF97_CAADBCA26528.label = South-East Corner
+Button_8C65D303_E8DA_BFCD_5E79_680960B40113_mobile.label = South-East Edge
+Button_4376075F_463C_56BA_F42B_44764B62E500.label = South-West Boundary
+Button_AED1AA40_B37C_3386_990E_36A704B42B88_mobile.label = South-West Corner
+Button_AED1AA40_B37C_3386_990E_36A704B42B88.label = South-West Corner
+Button_4376075F_463C_56BA_F42B_44764B62E500_mobile.label = South-West Edge
+Button_4303C850_31B1_E37E_CDDD_A9CA8EEBEA22.label = West Boundary
+Button_4303C850_31B1_E37E_CDDD_A9CA8EEBEA22_mobile.label = West Boundary
+Button_989170F4_EC14_6C3F_BE27_990AB87B338C_mobile.label = West Close View
+Button_989170F4_EC14_6C3F_BE27_990AB87B338C.label = West Side Close View
+
+### Image
+Image_87D21F85_C0BD_3438_FE41_A151153FCC58.url = skin/Image_87D21F85_C0BD_3438_FE41_A151153FCC58_en.png
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Joaquim & Seema Farmhouse
